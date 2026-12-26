@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "fe-mcp-freebie-radar": {
+      "type": "stdio",
+      "command": "node",
+      "runtime": { "type": "node", "version": "20" },
+      "args": ["server.mjs"],
+      "env": {
+        "RADAR_URL": "${RADAR_URL}",
+        "RADAR_BOT_TOKEN": "${RADAR_BOT_TOKEN}"
+      },
+      "timeout": 30000
+    }
+  }
+}
