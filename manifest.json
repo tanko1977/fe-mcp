@@ -1,0 +1,20 @@
+{
+  "name": "FE-MCP",
+  "id": "fe-mcp",
+  "version": "1.0.0",
+  "date": "2026-12-26",
+  "author": "tanko每日AI报告",
+  "description": "资源雷达（freebie-radar）通用智能体 MCP 插件，零第三方依赖，仅通过 HTTP 对接既有实例。",
+  "sourceProject": "freebie-radar v1.16.2",
+  "runtime": { "node": ">=18", "transport": "stdio", "dependencies": [] },
+  "env": {
+    "RADAR_URL": "雷达站点地址，必填",
+    "RADAR_BOT_TOKEN": "个人 Bot Token，必填，站点「我的 → 个人 Bot 接入」自助签发",
+    "FE_MCP_ENABLE_EXTRA": "设为 1 时开放受登录墙影响的 4 个公开只读扩展工具，默认关闭"
+  },
+  "tools": {
+    "default": ["radar_list_items", "radar_get_preferences", "radar_send_feedback", "radar_report_exposures"],
+    "optional": ["radar_get_stats", "radar_get_taxonomy", "radar_get_digest", "radar_external_search"]
+  },
+  "targets": ["Codex", "WorkBuddy", "DSH (DeepSeek Harness)"]
+}
