@@ -1,0 +1,23 @@
+{
+  "name": "FE-MCP 资源雷达",
+  "name_zh": "FE-MCP 资源雷达",
+  "name_en": "FE-MCP · Freebie Radar",
+  "description": "对接资源雷达，查询限免与资源条目、个性化偏好，回传反馈与曝光。",
+  "description_zh": "对接资源雷达，查询限免与资源条目、个性化偏好，回传反馈与曝光。",
+  "description_en": "Connect Freebie Radar to browse freebies, check preferences, and sync feedback.",
+  "source": "fe-mcp-freebie-radar",
+  "type": "mcp",
+  "auth_mode": "token",
+  "version": "1.0.0",
+  "minWorkbuddyVersion": "5.0.0",
+  "examples_zh": [
+    "看看今天有什么限免游戏或免费资源",
+    "帮我查一下资源雷达里评分最高的限免条目",
+    "把刚才收藏的条目同步回资源雷达"
+  ],
+  "examples_en": [
+    "What free games or resources are available today?",
+    "Find the top-rated freebies on Freebie Radar",
+    "Sync my stars and feedback back to Freebie Radar"
+  ]
+}
