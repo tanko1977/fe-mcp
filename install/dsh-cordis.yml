@@ -1,0 +1,14 @@
+# 合并进 $DSH_HOME/profiles/<name>/cordis.patch.yml（或启动时 --patch 本文件）
+# DSH 的 stdio 桥接会剥离名称含 TOKEN/KEY/SECRET 的环境变量，
+# 因此必须通过 config.env 从宿主环境读取并透传，不得把明文 Token 写入 YAML。
+- insert:
+  - id: mcp-fe-radar
+    name: '@deepseek-ai/dsh-mcp-client'
+    config:
+      serverName: fe_radar
+      transport: stdio
+      command: node
+      args: ['H:/雷达/FE-MCP/server.mjs']
+      env:
+        RADAR_URL: !!js process.env.RADAR_URL
+        RADAR_BOT_TOKEN: !!js process.env.RADAR_BOT_TOKEN
