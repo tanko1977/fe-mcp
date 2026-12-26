@@ -7,6 +7,16 @@
 - 适用：Codex、WorkBuddy、DSH（DeepSeek Harness）等支持 stdio MCP 的智能体
 - 许可：MIT（见 `LICENSE`）
 
+## 获取
+
+```sh
+git clone https://github.com/tanko1977/fe-mcp.git
+cd fe-mcp
+node test.mjs   # 可选：本地自测，不访问真实站点
+```
+
+零第三方依赖，无需 `npm install`。
+
 ## 快速开始（自然人用户 5 步）
 
 1. **准备雷达站点**：使用公开实例 `https://radar.zichuanlan.top`，或自行部署 freebie-radar。
