@@ -1,0 +1,34 @@
+{
+  "title": "连接资源雷达",
+  "title_en": "Connect Freebie Radar",
+  "description": "填写雷达站点地址与个人 Bot Token。凭证仅存储在本机 ~/.workbuddy 目录下，不会上传至第三方。",
+  "description_en": "Enter your radar site URL and personal Bot Token. Credentials are stored locally only under ~/.workbuddy.",
+  "docUrl": "https://radar.zichuanlan.top",
+  "docLabel": "打开资源雷达（我的 → 个人 Bot 接入）",
+  "docLabel_en": "Open Freebie Radar (Profile → Personal Bot Access)",
+  "fields": [
+    {
+      "key": "RADAR_URL",
+      "label": "雷达站点地址",
+      "label_en": "Radar URL",
+      "type": "text",
+      "required": true,
+      "defaultValue": "https://radar.zichuanlan.top",
+      "placeholder": "https://your-host",
+      "placeholder_en": "https://your-host",
+      "description": "公开实例或自建资源雷达的完整地址（含 http:// 或 https://）",
+      "description_en": "Full URL of the public or self-hosted Freebie Radar instance"
+    },
+    {
+      "key": "RADAR_BOT_TOKEN",
+      "label": "个人 Bot Token",
+      "label_en": "Personal Bot Token",
+      "type": "password",
+      "required": true,
+      "placeholder": "在站点「我的 → 个人 Bot 接入」生成",
+      "placeholder_en": "Generate in Profile → Personal Bot Access",
+      "description": "仅用于访问 /api/bot/*，明文只显示一次，与管理员凭据隔离",
+      "description_en": "Scoped to /api/bot/* only, shown once, isolated from admin credentials"
+    }
+  ]
+}
