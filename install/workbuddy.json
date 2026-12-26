@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fe-mcp": {
+      "command": "node",
+      "args": ["H:/雷达/FE-MCP/server.mjs"]
+    }
+  }
+}
