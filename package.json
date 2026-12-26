@@ -1,0 +1,14 @@
+{
+  "name": "fe-mcp",
+  "version": "1.0.0",
+  "description": "资源雷达通用智能体 MCP 桥接插件（兼容 Codex / WorkBuddy / DSH）",
+  "author": "tanko每日AI报告",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "fe-mcp": "./server.mjs" },
+  "files": ["server.mjs", "SKILL.md", "README.md", "LICENSE", "manifest.json", "install"],
+  "keywords": ["mcp", "agent", "freebie-radar", "codex", "workbuddy", "dsh"],
+  "engines": { "node": ">=18" },
+  "dependencies": {},
+  "scripts": { "start": "node server.mjs", "test": "node test.mjs" }
+}
